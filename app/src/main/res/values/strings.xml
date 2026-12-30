@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">TapLoop</string>
+    <string name="acc_desc">TapLoop repeats the taps and swipes you set up, and reads screen pixels to decide when to act and to check that an action worked. Nothing leaves the device.</string>
+</resources>

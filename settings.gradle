@@ -1,0 +1,5 @@
+// Maven Central's own hosts return 403 on this network; this is Google's mirror of it.
+pluginManagement { repositories { google(); maven { url 'https://maven-central.storage-download.googleapis.com/maven2/' }; gradlePluginPortal() } }
+dependencyResolutionManagement { repositories { google(); maven { url 'https://maven-central.storage-download.googleapis.com/maven2/' } } }
+rootProject.name = "TapLoop"
+include ':app'
